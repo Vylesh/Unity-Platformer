@@ -1,0 +1,640 @@
+fileFormatVersion: 2
+guid: 3a45d66a9dfd7704b9658e2b123761a8
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 2349198182604567191
+    second: ratRun_0
+  - first:
+      213: 36584736920404581
+    second: ratRun_1
+  - first:
+      213: -7292490330658060429
+    second: ratRun_2
+  - first:
+      213: 7636925163518706607
+    second: ratRun_3
+  - first:
+      213: 2287405925246303795
+    second: ratRun_4
+  - first:
+      213: -6396650292651078118
+    second: ratRun_5
+  - first:
+      213: -1354782671825891717
+    second: ratRun_6
+  - first:
+      213: -5983149775660002148
+    second: ratRun_7
+  - first:
+      213: 4241803834375084811
+    second: ratRun_8
+  - first:
+      213: 4332076589441169618
+    second: ratRun_9
+  - first:
+      213: 6440170311758071563
+    second: ratRun_10
+  - first:
+      213: 1061963183122918183
+    second: ratRun_11
+  - first:
+      213: 4270453503282271661
+    second: ratRun_12
+  - first:
+      213: 2996713599849802546
+    second: ratRun_13
+  - first:
+      213: -8359174638045103620
+    second: ratRun_14
+  - first:
+      213: -9087182934599534099
+    second: ratRun_15
+  - first:
+      213: -918512572723092739
+    second: ratRun_16
+  - first:
+      213: -4454020160117233663
+    second: ratRun_17
+  - first:
+      213: -8571899403211852950
+    second: ratRun_18
+  - first:
+      213: -6265615055751011015
+    second: ratRun_19
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: ratRun_0
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 616
+        width: 181
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 792732dec470a9020800000000000000
+      internalID: 2349198182604567191
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ratRun_1
+      rect:
+        serializedVersion: 2
+        x: 242
+        y: 617
+        width: 180
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5628758df99f18000800000000000000
+      internalID: 36584736920404581
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ratRun_2
+      rect:
+        serializedVersion: 2
+        x: 466
+        y: 618
+        width: 175
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 377c7297eaedbca90800000000000000
+      internalID: -7292490330658060429
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ratRun_3
+      rect:
+        serializedVersion: 2
+        x: 690
+        y: 615
+        width: 167
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa346cb59fecbf960800000000000000
+      internalID: 7636925163518706607
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ratRun_4
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 456
+        width: 158
+        height: 111
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33efd6fd19f7ebf10800000000000000
+      internalID: 2287405925246303795
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ratRun_5
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 459
+        width: 157
+        height: 115
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1e422223788a37a0800000000000000
+      internalID: -6396650292651078118
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ratRun_6
+      rect:
+        serializedVersion: 2
+        x: 466
+        y: 461
+        width: 155
+        height: 121
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7e86f18658d23de0800000000000000
+      internalID: -1354782671825891717
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ratRun_7
+      rect:
+        serializedVersion: 2
+        x: 691
+        y: 463
+        width: 154
+        height: 126
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c94d3d7aaf497fca0800000000000000
+      internalID: -5983149775660002148
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ratRun_8
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 323
+        width: 156
+        height: 120
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0b11d20d1aedda30800000000000000
+      internalID: 4241803834375084811
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ratRun_9
+      rect:
+        serializedVersion: 2
+        x: 239
+        y: 334
+        width: 173
+        height: 100
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d83d6da4b0ae1c30800000000000000
+      internalID: 4332076589441169618
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ratRun_10
+      rect:
+        serializedVersion: 2
+        x: 463
+        y: 336
+        width: 175
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b074b5de6c4106950800000000000000
+      internalID: 6440170311758071563
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ratRun_11
+      rect:
+        serializedVersion: 2
+        x: 688
+        y: 336
+        width: 173
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72ba59673e9dcbe00800000000000000
+      internalID: 1061963183122918183
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ratRun_12
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 182
+        width: 167
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da556fcd5d2b34b30800000000000000
+      internalID: 4270453503282271661
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ratRun_13
+      rect:
+        serializedVersion: 2
+        x: 242
+        y: 177
+        width: 171
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 23b21ac4427769920800000000000000
+      internalID: 2996713599849802546
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ratRun_14
+      rect:
+        serializedVersion: 2
+        x: 469
+        y: 170
+        width: 173
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf9fddb94fe3efb80800000000000000
+      internalID: -8359174638045103620
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ratRun_15
+      rect:
+        serializedVersion: 2
+        x: 694
+        y: 169
+        width: 175
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de9f3365447d3e180800000000000000
+      internalID: -9087182934599534099
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ratRun_16
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 18
+        width: 177
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df22c1d7ea9c043f0800000000000000
+      internalID: -918512572723092739
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ratRun_17
+      rect:
+        serializedVersion: 2
+        x: 243
+        y: 18
+        width: 180
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 108a8c543442032c0800000000000000
+      internalID: -4454020160117233663
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ratRun_18
+      rect:
+        serializedVersion: 2
+        x: 468
+        y: 17
+        width: 181
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a63bc2d98ee7a0980800000000000000
+      internalID: -8571899403211852950
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ratRun_19
+      rect:
+        serializedVersion: 2
+        x: 693
+        y: 17
+        width: 181
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9352f9ead401c09a0800000000000000
+      internalID: -6265615055751011015
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      ratRun_0: 2349198182604567191
+      ratRun_1: 36584736920404581
+      ratRun_10: 6440170311758071563
+      ratRun_11: 1061963183122918183
+      ratRun_12: 4270453503282271661
+      ratRun_13: 2996713599849802546
+      ratRun_14: -8359174638045103620
+      ratRun_15: -9087182934599534099
+      ratRun_16: -918512572723092739
+      ratRun_17: -4454020160117233663
+      ratRun_18: -8571899403211852950
+      ratRun_19: -6265615055751011015
+      ratRun_2: -7292490330658060429
+      ratRun_3: 7636925163518706607
+      ratRun_4: 2287405925246303795
+      ratRun_5: -6396650292651078118
+      ratRun_6: -1354782671825891717
+      ratRun_7: -5983149775660002148
+      ratRun_8: 4241803834375084811
+      ratRun_9: 4332076589441169618
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+  script: {fileID: 21037, guid: 0000000000000000e000000000000000, type: 0}
