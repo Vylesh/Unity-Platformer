@@ -1,14 +1,13 @@
+using System.Collections;
+using System.Collections.Generic;
 using UnityEngine;
 
 public class PlayerSound : MonoBehaviour
 {
-    // Start is called once before the first execution of Update after the MonoBehaviour is created
-    private void Start()
-    {
-    }
+    public AudioClip footsteps;
 
-    // Update is called once per frame
-    private void Update()
+    public void FootStepsAudio()
     {
+        AudioSource.PlayClipAtPoint(footsteps, transform.position);
     }
 }
