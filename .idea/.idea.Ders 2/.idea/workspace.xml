@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project version="4">
+  <component name="AgentSessionsTreeProjectOrder"><![CDATA[{}]]></component>
   <component name="AirSandboxBuildReloadHold">{}</component>
   <component name="AutoImportSettings">
     <option name="autoReloadType" value="SELECTIVE" />
@@ -11,17 +12,7 @@
     <configurations />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="f18bbb40-d549-42a5-b83a-ab4e535c24f2" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/Assets/Scripts/PlayerAnim.cs" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Assets/Scripts/PlayerSound.cs" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/.idea.Ders 2/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/.idea.Ders 2/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Scenes/SampleScene.unity" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scenes/SampleScene.unity" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Scripts/PlayerMove.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scripts/PlayerMove.cs" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Tilesheets/Tiles/ratRun.png.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Tilesheets/Tiles/ratRun.png.meta" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Packages/manifest.json" beforeDir="false" afterPath="$PROJECT_DIR$/Packages/manifest.json" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Packages/packages-lock.json" beforeDir="false" afterPath="$PROJECT_DIR$/Packages/packages-lock.json" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/ProjectSettings/TagManager.asset" beforeDir="false" afterPath="$PROJECT_DIR$/ProjectSettings/TagManager.asset" afterDir="false" />
-    </list>
+    <list default="true" id="f18bbb40-d549-42a5-b83a-ab4e535c24f2" name="Changes" comment="" />
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -35,69 +26,73 @@
   <component name="Git.Settings">
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
+  <component name="GitHubPullRequestSearchHistory"><![CDATA[{
+  "lastFilter": {}
+}]]></component>
   <component name="GithubPullRequestsUISettings"><![CDATA[{
   "selectedUrlAndAccountId": {
     "url": "https://github.com/Vylesh/Ders-2.git",
     "accountId": "6661be71-cf52-4752-b969-cd7d98bbafeb"
   }
 }]]></component>
+  <component name="MetaFilesCheckinStateConfiguration" checkMetaFiles="true" />
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.0" />
-      <entry key="MS500" value="1.0" />
-      <entry key="S2" value="1.00000049373202" />
-      <entry key="S5" value="1.0045457702080025" />
-      <entry key="S10" value="1.150294619069671" />
-      <entry key="S30" value="4.170558609052728" />
-      <entry key="S60" value="10.862321737942962" />
-      <entry key="M2" value="20.375194680335664" />
-      <entry key="M5" value="31.11789601773014" />
-      <entry key="M10" value="36.09114518107753" />
-      <entry key="M15" value="37.94817300965299" />
-      <entry key="M30" value="39.91545621803815" />
-      <entry key="H1" value="40.94261494303084" />
-      <entry key="H2" value="41.467470618878046" />
-      <entry key="H4" value="41.732768672887914" />
-      <entry key="D1" value="41.95532655547167" />
-      <entry key="W1" value="41.99361476761184" />
+      <entry key="MS100" value="1.0060872232893023" />
+      <entry key="MS500" value="1.3707110024487232" />
+      <entry key="S2" value="2.683950877632059" />
+      <entry key="S5" value="5.803449451595914" />
+      <entry key="S10" value="9.962465991795458" />
+      <entry key="S30" value="16.387002888425542" />
+      <entry key="S60" value="18.914732317130255" />
+      <entry key="M2" value="20.380228647795324" />
+      <entry key="M5" value="21.776839007901273" />
+      <entry key="M10" value="25.977192621821242" />
+      <entry key="M15" value="30.983344656721435" />
+      <entry key="M30" value="41.549880101387195" />
+      <entry key="H1" value="50.67960215398876" />
+      <entry key="H2" value="56.71205647775791" />
+      <entry key="H4" value="60.18384201356507" />
+      <entry key="D1" value="63.33864307232278" />
+      <entry key="W1" value="63.90488075541976" />
     </decayedCancelled>
     <decayedSelected>
-      <entry key="MS100" value="2.3969074930954302E-234" />
-      <entry key="MS500" value="1.941297233399728E-47" />
-      <entry key="S2" value="2.9667840745077657E-12" />
-      <entry key="S5" value="4.2639284548303807E-5" />
-      <entry key="S10" value="0.013879725766151698" />
-      <entry key="S30" value="1.076928975081451" />
-      <entry key="S60" value="3.7866220887443176" />
-      <entry key="M2" value="7.410183501486719" />
-      <entry key="M5" value="11.26454969181681" />
-      <entry key="M10" value="12.9891756524259" />
-      <entry key="M15" value="13.625303412827854" />
-      <entry key="M30" value="14.294948015065387" />
-      <entry key="H1" value="14.642925580836785" />
-      <entry key="H2" value="14.8203099776439" />
-      <entry key="H4" value="14.909864797228064" />
-      <entry key="D1" value="14.984936991865617" />
-      <entry key="W1" value="14.99784714826262" />
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="0.0" />
+      <entry key="S2" value="5.39260444353725E-289" />
+      <entry key="S5" value="8.58252267376286E-116" />
+      <entry key="S10" value="6.2270651671347056E-58" />
+      <entry key="S30" value="3.8266719857446997E-19" />
+      <entry key="S60" value="2.25719485408578E-9" />
+      <entry key="M2" value="1.809203863503491E-4" />
+      <entry key="M5" value="0.16098197554907784" />
+      <entry key="M10" value="1.552792048823662" />
+      <entry key="M15" value="3.306490819663614" />
+      <entry key="M30" value="7.041953450600565" />
+      <entry key="H1" value="10.277397165614415" />
+      <entry key="H2" value="12.416092222624957" />
+      <entry key="H4" value="13.647010524746664" />
+      <entry key="D1" value="14.765524935989795" />
+      <entry key="W1" value="14.96627689737322" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="6.011447330785724E-4" />
-      <entry key="MS500" value="0.2268797888292902" />
-      <entry key="S2" value="0.6901589904094153" />
-      <entry key="S5" value="0.8659626039181524" />
-      <entry key="S10" value="1.078714934456823" />
-      <entry key="S30" value="5.111159703070956" />
-      <entry key="S60" value="14.4673138965565" />
-      <entry key="M2" value="27.61799673122095" />
-      <entry key="M5" value="42.28172079324732" />
-      <entry key="M10" value="49.02220550181878" />
-      <entry key="M15" value="51.53280698573262" />
-      <entry key="M30" value="54.18905033771595" />
-      <entry key="H1" value="55.57459767529617" />
-      <entry key="H2" value="56.28224125717759" />
-      <entry key="H4" value="56.639846638377776" />
-      <entry key="D1" value="56.9397966760457" />
-      <entry key="W1" value="56.99139516101047" />
+      <entry key="MS100" value="0.945362004101762" />
+      <entry key="MS500" value="1.3552464529060853" />
+      <entry key="S2" value="2.6775442079591687" />
+      <entry key="S5" value="5.7984822674404635" />
+      <entry key="S10" value="9.958156907325597" />
+      <entry key="S30" value="16.384518252865046" />
+      <entry key="S60" value="18.91327206247456" />
+      <entry key="M2" value="20.37961104518643" />
+      <entry key="M5" value="21.936046860646215" />
+      <entry key="M10" value="27.522866994027765" />
+      <entry key="M15" value="34.27985192872172" />
+      <entry key="M30" value="48.58125680662085" />
+      <entry key="H1" value="60.94929009048171" />
+      <entry key="H2" value="69.12349355830636" />
+      <entry key="H4" value="73.8282945341178" />
+      <entry key="D1" value="78.10370676979814" />
+      <entry key="W1" value="78.87109086653848" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo">{
@@ -192,6 +187,7 @@
   <component name="TypeScriptGeneratedFilesManager">
     <option name="version" value="3" />
   </component>
+  <component name="UnityCheckinConfiguration" checkUnsavedScenes="true" />
   <component name="UnityProjectConfiguration" hasMinimizedUI="true" />
   <component name="UnityProjectDiscoverer">
     <option name="hasUnityReference" value="true" />
@@ -201,6 +197,8 @@
   <component name="UnityUnitTestConfiguration" currentTestLauncher="Both" />
   <component name="VcsManagerConfiguration">
     <option name="CLEAR_INITIAL_COMMIT_MESSAGE" value="true" />
+    <MESSAGE value="Updated Scripts as&#10;- Move functions to Rat&#10;- Code Cleanup&#10;- Animations" />
+    <option name="LAST_COMMIT_MESSAGE" value="Updated Scripts as&#10;- Move functions to Rat&#10;- Code Cleanup&#10;- Animations" />
   </component>
   <component name="XDebuggerManager">
     <breakpoint-manager>
