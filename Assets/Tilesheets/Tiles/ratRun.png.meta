@@ -162,12 +162,12 @@ TextureImporter:
       name: ratRun_0
       rect:
         serializedVersion: 2
-        x: 18
-        y: 616
-        width: 181
-        height: 85
+        x: 0
+        y: 600
+        width: 225
+        height: 150
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -184,12 +184,12 @@ TextureImporter:
       name: ratRun_1
       rect:
         serializedVersion: 2
-        x: 242
-        y: 617
-        width: 180
-        height: 88
+        x: 225
+        y: 600
+        width: 225
+        height: 150
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -206,12 +206,12 @@ TextureImporter:
       name: ratRun_2
       rect:
         serializedVersion: 2
-        x: 466
-        y: 618
-        width: 175
-        height: 90
+        x: 450
+        y: 600
+        width: 225
+        height: 150
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -228,12 +228,12 @@ TextureImporter:
       name: ratRun_3
       rect:
         serializedVersion: 2
-        x: 690
-        y: 615
-        width: 167
-        height: 97
+        x: 675
+        y: 600
+        width: 225
+        height: 150
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -250,12 +250,12 @@ TextureImporter:
       name: ratRun_4
       rect:
         serializedVersion: 2
-        x: 15
-        y: 456
-        width: 158
-        height: 111
+        x: 0
+        y: 450
+        width: 225
+        height: 150
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -272,12 +272,12 @@ TextureImporter:
       name: ratRun_5
       rect:
         serializedVersion: 2
-        x: 240
-        y: 459
-        width: 157
-        height: 115
+        x: 225
+        y: 450
+        width: 225
+        height: 150
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -294,12 +294,12 @@ TextureImporter:
       name: ratRun_6
       rect:
         serializedVersion: 2
-        x: 466
-        y: 461
-        width: 155
-        height: 121
+        x: 450
+        y: 450
+        width: 225
+        height: 150
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -316,12 +316,12 @@ TextureImporter:
       name: ratRun_7
       rect:
         serializedVersion: 2
-        x: 691
-        y: 463
-        width: 154
-        height: 126
+        x: 675
+        y: 450
+        width: 225
+        height: 150
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -338,12 +338,12 @@ TextureImporter:
       name: ratRun_8
       rect:
         serializedVersion: 2
-        x: 17
-        y: 323
-        width: 156
-        height: 120
+        x: 0
+        y: 300
+        width: 225
+        height: 150
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -360,12 +360,12 @@ TextureImporter:
       name: ratRun_9
       rect:
         serializedVersion: 2
-        x: 239
-        y: 334
-        width: 173
-        height: 100
+        x: 225
+        y: 300
+        width: 225
+        height: 150
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -382,12 +382,12 @@ TextureImporter:
       name: ratRun_10
       rect:
         serializedVersion: 2
-        x: 463
-        y: 336
-        width: 175
-        height: 89
+        x: 450
+        y: 300
+        width: 225
+        height: 150
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -404,12 +404,12 @@ TextureImporter:
       name: ratRun_11
       rect:
         serializedVersion: 2
-        x: 688
-        y: 336
-        width: 173
-        height: 86
+        x: 675
+        y: 300
+        width: 225
+        height: 150
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -426,12 +426,12 @@ TextureImporter:
       name: ratRun_12
       rect:
         serializedVersion: 2
-        x: 15
-        y: 182
-        width: 167
-        height: 90
+        x: 0
+        y: 150
+        width: 225
+        height: 150
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -448,12 +448,12 @@ TextureImporter:
       name: ratRun_13
       rect:
         serializedVersion: 2
-        x: 242
-        y: 177
-        width: 171
-        height: 92
+        x: 225
+        y: 150
+        width: 225
+        height: 150
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -470,12 +470,12 @@ TextureImporter:
       name: ratRun_14
       rect:
         serializedVersion: 2
-        x: 469
-        y: 170
-        width: 173
-        height: 96
+        x: 450
+        y: 150
+        width: 225
+        height: 150
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -492,12 +492,12 @@ TextureImporter:
       name: ratRun_15
       rect:
         serializedVersion: 2
-        x: 694
-        y: 169
-        width: 175
-        height: 94
+        x: 675
+        y: 150
+        width: 225
+        height: 150
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -514,12 +514,12 @@ TextureImporter:
       name: ratRun_16
       rect:
         serializedVersion: 2
-        x: 19
-        y: 18
-        width: 177
-        height: 93
+        x: 0
+        y: 0
+        width: 225
+        height: 150
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -536,12 +536,12 @@ TextureImporter:
       name: ratRun_17
       rect:
         serializedVersion: 2
-        x: 243
-        y: 18
-        width: 180
-        height: 90
+        x: 225
+        y: 0
+        width: 225
+        height: 150
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -558,12 +558,12 @@ TextureImporter:
       name: ratRun_18
       rect:
         serializedVersion: 2
-        x: 468
-        y: 17
-        width: 181
-        height: 89
+        x: 450
+        y: 0
+        width: 225
+        height: 150
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -580,12 +580,12 @@ TextureImporter:
       name: ratRun_19
       rect:
         serializedVersion: 2
-        x: 693
-        y: 17
-        width: 181
-        height: 87
+        x: 675
+        y: 0
+        width: 225
+        height: 150
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -602,7 +602,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 
+    spriteID: 169a0733e0e93a44bb7f3f8ba44a1179
     internalID: 0
     vertices: []
     indices: 
@@ -610,7 +610,9 @@ TextureImporter:
     weights: []
     secondaryTextures: []
     spriteCustomMetadata:
-      entries: []
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":4.0,"y":5.0},"gridSpriteSize":{"x":225.0,"y":150.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
     nameFileIdTable:
       ratRun_0: 2349198182604567191
       ratRun_1: 36584736920404581

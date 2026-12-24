@@ -144,7 +144,7 @@ Transform:
   m_GameObject: {fileID: 143016417}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -0.33, y: -0.58, z: 0}
+  m_LocalPosition: {x: -0.33, y: -0.61, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -403,7 +403,7 @@ GameObject:
   - component: {fileID: 629042715}
   - component: {fileID: 629042714}
   - component: {fileID: 629042716}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: Tilemap
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -1634,7 +1634,7 @@ BoxCollider2D:
   m_UsedByEffector: 0
   m_CompositeOperation: 0
   m_CompositeOrder: 0
-  m_Offset: {x: -0.0020291805, y: -0.7367133}
+  m_Offset: {x: 0, y: -0.72935075}
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0, y: 0}
@@ -1643,8 +1643,8 @@ BoxCollider2D:
     adaptiveTilingThreshold: 0
     drawMode: 0
     adaptiveTiling: 0
-  m_AutoTiling: 1
-  m_Size: {x: 4.6921754, y: 0.71378684}
+  m_AutoTiling: 0
+  m_Size: {x: 4.6800003, y: 0.7012986}
   m_EdgeRadius: 0
 --- !u!1 &1686663958
 GameObject:
@@ -1659,8 +1659,10 @@ GameObject:
   - component: {fileID: 1686663959}
   - component: {fileID: 1686663963}
   - component: {fileID: 1686663962}
+  - component: {fileID: 1686663965}
+  - component: {fileID: 1686663964}
   m_Layer: 0
-  m_Name: PlayerBoi
+  m_Name: Rat
   m_TagString: Player
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -1700,8 +1702,8 @@ CapsuleCollider2D:
   m_UsedByEffector: 0
   m_CompositeOperation: 0
   m_CompositeOrder: 0
-  m_Offset: {x: -0.087519936, y: -0.1420177}
-  m_Size: {x: 2.0098865, y: 0.9675318}
+  m_Offset: {x: -0.0915289, y: -0.1495724}
+  m_Size: {x: 1.9216887, y: 0.8617758}
   m_Direction: 1
 --- !u!212 &1686663960
 SpriteRenderer:
@@ -1772,7 +1774,7 @@ Transform:
   m_GameObject: {fileID: 1686663958}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0.512, y: -1.23, z: 0}
+  m_LocalPosition: {x: 0.512, y: -1.297, z: 0}
   m_LocalScale: {x: 0.9297, y: 0.9868, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -1798,6 +1800,7 @@ MonoBehaviour:
   isGrounded: 0
   jumpForce: 5
   speed: 3
+  isLookingLeft: 1
 --- !u!50 &1686663963
 Rigidbody2D:
   serializedVersion: 5
@@ -1825,6 +1828,40 @@ Rigidbody2D:
   m_SleepingMode: 1
   m_CollisionDetection: 0
   m_Constraints: 4
+--- !u!114 &1686663964
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1686663958}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2d077cfda712f3b40821fbcdd79667ef, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PlayerAnim
+--- !u!95 &1686663965
+Animator:
+  serializedVersion: 7
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1686663958}
+  m_Enabled: 1
+  m_Avatar: {fileID: 0}
+  m_Controller: {fileID: 9100000, guid: 30318456166dfd842beab267f60d2a2e, type: 2}
+  m_CullingMode: 0
+  m_UpdateMode: 0
+  m_ApplyRootMotion: 0
+  m_LinearVelocityBlending: 0
+  m_StabilizeFeet: 0
+  m_AnimatePhysics: 0
+  m_WarningMessage: 
+  m_HasTransformHierarchy: 1
+  m_AllowConstantClipSamplingOptimization: 1
+  m_KeepAnimatorStateOnDisable: 0
+  m_WriteDefaultValuesOnDisable: 0
 --- !u!1 &1753412641
 GameObject:
   m_ObjectHideFlags: 0
@@ -1835,7 +1872,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1753412643}
   - component: {fileID: 1753412642}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: Ground
   m_TagString: Untagged
   m_Icon: {fileID: 0}
